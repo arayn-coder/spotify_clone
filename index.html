@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>spotify</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utlity.css">
+    <link rel="icon" type="img/x-icon" href="img/faviconV2.ico">
+</head>
+
+<body>
+    <div class="main-box">
+        <div class="header-mainbox  flex align">
+            <div class="header-box flex align">
+                <div class="logo">
+                    <img src="img/logo.svg" alt="" srcset="">
+                </div>
+                <div class="home">
+                    <img src="img/home.svg" alt="" srcset="">
+                </div>
+                <div class="search-wrapper">
+                    <span class="icon"><img src="img/search.svg" alt="" srcset=""></span>
+                    <input type="search" placeholder="What do you want to play?">
+                    <span class="line"></span>
+                    <span class="browse-icon"><img src="https://cdn-icons-png.flaticon.com/128/1091/1091502.png"
+                            loading="lazy" alt="Folder " title="Folder " width="20" height="20"></span>
+                </div>
+            </div>
+            <div class="end-items flex align">
+                <span class="premium">Premium</span>
+                <div class="support">Support</div>
+                <div class="download">Download</div>
+                <div class="seperat"></div>
+                <div class="signup">Sign up</div>
+                <div class="login-btn">
+                    <button>Login</button>
+                </div>
+            </div>
+        </div>
+        <div class="container-lr flex">
+            <div class="left-box  bg-greay">
+                <div class="left-header flex align">
+                    <div class="Library">Your library</div>
+                    <div class="plus-icon"><img src="img/plus-icon.svg" alt="" srcset=""></div>
+                </div>
+
+                <div class="songlist ">
+                    <ul>
+
+                    </ul>
+                </div>
+
+
+
+                <div class="footer ">
+                    <div class="upper-part flex align">
+                        <div class="leagal">leagal</div>
+                        <div class="sp">Safty&PrivacyCenter</div>
+                        <div class="pp">Private&Policy</div>
+                    </div>
+                    <div class="lower-part flex align">
+                        <div class="cookies">Cookeis</div>
+                        <div class="ab-ads">Abour ads</div>
+                        <div class="access">Accessibility</div>
+                    </div>
+                </div>
+            </div>
+            <div class="right-box  bg-greay">
+                <div class="treanding">Treanding Song</div>
+
+                <div class="card-continer">
+                    <button class="arrow prev" aria-label="previous">&#10094;</button>
+                    <div class="track" id="track">
+                        <div class="card ">
+                            <a href="Songs/Saiyaara Title.mp3"></a>
+                            <button class="media-btn play-icon">
+                                <svg class="icon" viewBox="0 0 24 24" width="28" height="28" fill="black">
+                                    <polygon points="5,3 19,12 5,21" />
+                                </svg>
+                            </button>
+                            <div class="card-img"><img
+                                    src="https://c.saavncdn.com/598/Saiyaara-Hindi-2025-20250703061754-500x500.jpg"
+                                    alt="" srcset=""></div>
+                            <h2>Saiyaara</h2>
+                            <p>Various Artists</p>
+                        </div>
+                        <div class="card ">
+                            <a href="Songs/Jo Tere Sang .mp3"></a>
+                            <button class="media-btn play-icon">
+                                <svg class="icon" viewBox="0 0 24 24" width="28" height="28" fill="black">
+                                    <polygon points="5,3 19,12 5,21" />
+                                </svg>
+                            </button>
+                            <div class="card-img "><img
+                                    src="https://lh3.googleusercontent.com/DUtYbQ3OHo2ds2xD96ISUBK36_HCLTMuKv3qYiP0rHxQYNTA4FbN5rU-x837YeVV0XzKmk2NWO5yGLk=w544-h544-l90-rj"
+                                    alt="" srcset=""></div>
+                            <h2>Hashtag Hits</h2>
+                            <p>Various Artists</p>
+                        </div>
+                        <div class="card ">
+                            <a href="Songs/Love Me Like You.mp3"></a>
+                            <button class="media-btn play-icon">
+                                <svg class="icon" viewBox="0 0 24 24" width="28" height="28" fill="black">
+                                    <polygon points="5,3 19,12 5,21" />
+                                </svg>
+                            </button>
+                            <div class="card-img "><img
+                                    src="https://lh3.googleusercontent.com/V5ZNxBoj3CZYMask5irKCM5_CGfw5G0WoE2R7wK1WZz6AR5IvLwTQ1aV6akmoc81bJRaVwzY59mmQHjV=w544-h544-l90-rj"
+                                    alt="" srcset=""></div>
+                            <h2>Love Me Like</h2>
+                            <p>Ellie Goulding</p>
+                        </div>
+                        <div class="card  ">
+                            <a href="Songs/Skyfall.mp3"></a>
+                            <button class="media-btn play-icon">
+                                <svg class="icon" viewBox="0 0 24 24" width="28" height="28" fill="black">
+                                    <polygon points="5,3 19,12 5,21" />
+                                </svg>
+                            </button>
+                            <div class="card-img "><img
+                                    src="https://lh3.googleusercontent.com/PhVU-kMJ5nBN-2e-L_JCVTW5kan4xPPMteWl4ta9CVDxwzL8OwQpdMPytZeelTb53xNr-dwuQIoOUrq9ZQ=w544-h544-l90-rj"
+                                    alt="" srcset=""></div>
+                            <h2>Skyfall</h2>
+                            <p>Adele</p>
+                        </div>
+                        <div class="card  ">
+                            <a href="Songs/Main Rahoon Ya Na Rahoon.mp3"></a>
+                            <button class="media-btn play-icon">
+                                <svg class="icon" viewBox="0 0 24 24" width="28" height="28" fill="black">
+                                    <polygon points="5,3 19,12 5,21" />
+                                </svg>
+                            </button>
+                            <div class="card-img "><img
+                                    src="https://lh3.googleusercontent.com/_SiyLOqI9vxTXPQENnUEZwGd662L5m1XvVcbyXiljtNZFr2GniEt7DQU--fsIZukDCvHYMkejW9IHGR1=w544-h544-l90-rj"
+                                    alt="" srcset=""></div>
+                            <h2>Main Rhoon</h2>
+                            <p>Arman Malik</p>
+                        </div>
+                        <div class="card">
+                            <a href="Songs/Phir Se Ud Chala.mp3"></a>
+                            <button class="media-btn play-icon">
+                                <svg class="icon" viewBox="0 0 24 24" width="28" height="28" fill="black">
+                                    <polygon points="5,3 19,12 5,21" />
+                                </svg>
+                            </button>
+                            <div class="card-img "><img
+                                    src="https://lh3.googleusercontent.com/KYw74XSQwtKPbZTrHMNEBAnEMg1P1gNGwymnZwBSjstbqSE-MpigGlTIy6IZvC-ERlRkeP0c7VTiZObS=w544-h544-l90-rj"
+                                    alt="" srcset=""></div>
+                            <h2>Phir Se Ud Chala</h2>
+                            <p>Mohit Chauhan</p>
+                        </div>
+                        <div class="card ">
+                            <a href="Songs/Channa Ve.mp3"></a>
+                            <button class="media-btn play-icon">
+                                <svg class="icon" viewBox="0 0 24 24" width="28" height="28" fill="black">
+                                    <polygon points="5,3 19,12 5,21" />
+                                </svg>
+                            </button>
+                            <div class="card-img "><img
+                                    src="https://lh3.googleusercontent.com/5bVRrRHi0EZ_MBeMh3Omxev5rvSttGNlzP8wuZGhdAdaIQLs4K9lP0LzkY3_bgR00WtgJj3Rssy6HNdr=w544-h544-l90-rj"
+                                    alt="" srcset=""></div>
+                            <h2>Channa Ve</h2>
+                            <p>Various ArtistsAkhil Sachdeva</p>
+                        </div>
+                    </div>
+                    <button class="arrow next" aria-label="next">&#10095;</button>
+                </div>
+                <div class="play-bar">
+                    <div class="above-item">
+                        <div class="songinfo"></div>
+                        <div class="playbar-buttons flex align">
+                            <img id="prev_btn" class="invert height" src="img/previous.svg" alt="" srcset="">
+                            <img id="play_btn" class=" invert height" src="img/play.svg" alt="" srcset="">
+                            <img id="next_btn" class="invert height " src="img/next.svg" alt="" srcset="">
+                        </div>
+                        <div class="above-end flex align">
+                            <!-- <div class="timeinfo"></div> -->
+                            <img height="28px" class="invert volumeSvg" src="img/volume-max.svg" alt="">
+                            <div class="range">
+                                <input type="range" name="volume" id="">
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="seek-bar">
+                        <div class="seekbar-circle"></div>
+                    </div>
+                    <div class="timeinfo"></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+ 
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

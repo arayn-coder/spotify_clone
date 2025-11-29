@@ -1,0 +1,31 @@
+.border{
+    border: 1px solid red;
+}
+
+.flex{
+    display: flex;
+    
+}
+
+.justify{
+    justify-content: center;
+}
+.align{
+    align-items: center;
+}
+
+.bg-greay{
+    background: #121212;
+}
+
+.bg-dark-grey{
+    background-color: #1f1f1f;
+}
+
+.invert{
+    filter: invert(1);
+}
+
+.height img{
+    height: 28px;
+}

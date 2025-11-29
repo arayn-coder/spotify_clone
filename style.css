@@ -1,0 +1,665 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+
+}
+
+/* Scrollbar width */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Scrollbar track (background) */
+::-webkit-scrollbar-track {
+  background: #121212;
+  /* Change from white to black */
+}
+
+/* Scrollbar thumb (draggable part) */
+::-webkit-scrollbar-thumb {
+  background-color: #888;
+  border-radius: 10px;
+}
+
+/* Scrollbar thumb on hover */
+::-webkit-scrollbar-thumb:hover {
+  background-color: #3e3d3d;
+}
+
+/* For Firefox */
+.scrollable-element {
+  scrollbar-color: #737373 #121212;
+  /* thumb, track */
+  scrollbar-width: thin;
+}
+
+
+body {
+  background-color: black;
+  color: white;
+}
+
+.home img {
+  height: 30px;
+}
+
+.header-mainbox {
+  width: 100vw;
+  height: 50px;
+  justify-content: space-between;
+  cursor: pointer;
+  margin-top: 5px;
+
+
+}
+
+.header-box {
+  gap: 18px;
+  padding: 8px 16px;
+}
+
+
+
+.logo img {
+  filter: invert(1);
+}
+
+.home img {
+  filter: invert(1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-wrapper {
+  width: 360px;
+  /* set the size you need */
+  background: #1e1e1e;
+  /* dark bar colour */
+  border-radius: 2rem;
+  /* rounded pill ends */
+  padding: .5rem 1rem;
+  /* space for the icon on the right */
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  /* space between icon and input */
+}
+
+/* ---------- 3. THE ICON ---------- */
+.search-wrapper .icon {
+  flex: 0 0 auto;
+  /* no grow/shrink */
+  width: 20px;
+  height: 20px;
+  opacity: .75;
+  /* match muted look */
+}
+
+/* ---------- 4. THE INPUT ---------- */
+.search-wrapper input {
+  flex: 1 1 auto;
+  /* take remaining width */
+  border: none;
+  outline: none;
+  background: transparent;
+  /* inherit dark bar */
+  color: #fff;
+  font-size: 1rem;
+}
+
+/* optional placeholder colour */
+.search-wrapper input::placeholder {
+  color: #9f9f9f;
+}
+
+.icon img {
+  filter: invert(1);
+}
+
+.search-wrapper .line {
+  width: 1px;
+  height: 20px;
+  background-color: #9f9f9f;
+  opacity: 0.5;
+}
+
+.browse-icon img {
+  filter: invert(0.7);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.end-items {
+  gap: 18px;
+  padding: 8px 16px;
+  color: #989898;
+  font-weight: 700;
+  font-size: 16px;
+
+}
+
+.seperat {
+  width: 1px;
+  height: 27px;
+  background-color: white;
+  opacity: 0.5;
+}
+
+.login-btn button {
+  background-color: white;
+  color: black;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.end-items>* {
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+}
+
+.end-items>*:hover {
+  transform: scale(1.05);
+  color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.home:hover img {
+  transform: scale(1.1);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.browse-icon:hover img {
+  transform: scale(1.1);
+  filter: invert(1);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.left-box {
+  width: 25vw;
+  height: 85vh;
+  margin: 7px 0px;
+  position: relative;
+  background-color: #121212;
+  border: 0.5px solid black;
+  border-radius: 6px;
+
+}
+
+.right-box {
+  width: 75vw;
+  height: 85vh;
+  padding: 8px 16px;
+  margin: 7px 11px;
+  background-color: #121212;
+  border: 0.5px solid black;
+  border-radius: 6px;
+}
+
+.left-header {
+  justify-content: space-between;
+  padding: 8px 16px 42px;
+  font-style: bolder;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+
+
+.box1-content {
+  flex-direction: column;
+  gap: 10px;
+
+
+}
+
+.box1-content h3 {
+  margin-top: 6px;
+  padding-top: 6px;
+
+}
+
+.create-btn button {
+  background-color: white;
+  color: black;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 1rem;
+  margin-top: 15px;
+
+}
+
+.box2-content {
+  flex-direction: column;
+  gap: 10px;
+}
+
+
+
+.header-box2>* {
+  margin-left: 10px;
+}
+
+.footer {
+  font-size: small;
+  color: #9f9f9f;
+  position: absolute;
+  bottom: 30px;
+  left: 20px;
+}
+
+.upper-part {
+  gap: 10px;
+  padding: 6px 16px;
+  cursor: pointer;
+}
+
+.lower-part {
+  gap: 10px;
+  padding: 6px 16px;
+  cursor: pointer;
+
+}
+
+.treanding {
+  font-size: 28px;
+  font-weight: 700;
+  padding: 8px 16px;
+}
+
+.card {
+  flex: 0 0 180px;
+  margin: 8px;
+  padding: 0.75rem;
+  border-radius: 7px;
+  padding: 0.75rem;
+  text-align: left;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  position: relative;
+  cursor: pointer;
+
+}
+
+.card-img img {
+  width: 100%;
+  object-fit: cover;
+  aspect-ratio: 3/4;
+  border-radius: 6px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #9f9f9f;
+
+}
+
+.card:hover {
+  transform: scale(1.05);
+  background-color: #1f1f1f;
+}
+
+.card-continer {
+
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding-inline: 0.5rem;
+}
+
+.card a {
+  display: none;
+}
+
+/* Glowing wave effect around playing card */
+.card.playing {
+  position: relative;
+  z-index: 1;
+  animation: glow-pulse 2s ease-in-out infinite;
+  border: 2px solid #1DB954;
+  border-radius: 12px;
+  box-shadow: 0 0 12px #1DB954;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Pulsing animation keyframes */
+@keyframes glow-pulse {
+  0% {
+    box-shadow: 0 0 0px #1DB954;
+    border-color: #1DB954;
+  }
+
+  50% {
+    box-shadow: 0 0 25px #1DB954;
+    border-color: #1ED760;
+  }
+
+  100% {
+    box-shadow: 0 0 0px #1DB954;
+    border-color: #1DB954;
+  }
+}
+
+
+
+.track {
+  display: flex;
+  gap: 0.75rem;
+  scroll-behavior: smooth;
+  /* animated scrolling */
+  overflow-x: auto;
+  /* horizontal scroll */
+  scrollbar-width: none;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  translate: 0 -50%;
+  background: #000b;
+  color: #fff;
+  border: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.3rem;
+  display: grid;
+  place-items: center;
+  z-index: 1;
+  opacity: 0;
+}
+
+.prev {
+  left: 0.75rem
+}
+
+.next {
+  right: 0.75rem
+}
+
+.card-continer:hover .next {
+  opacity: 1;
+}
+
+
+
+.playbtn {
+  width: 60px;
+  height: 60px;
+  background-color: #1DB954;
+  /* Spotify green */
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: transform 0.2s;
+  opacity: 0;
+  position: absolute;
+  bottom: 100px;
+  left: 58%;
+}
+
+.playbtn:hover {
+  transform: scale(1.05);
+  background-color: #2ea558;
+}
+
+.play-icon {
+  width: 0;
+  height: 0;
+  border-left: 16px solid black;
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+  margin-left: 3px;
+}
+
+.card:hover .media-btn{
+
+  opacity: 1;
+}
+
+
+.playbtn:hover,
+.pausebtn:hover {
+  transform: scale(1.1);
+}
+
+/* Pause icon (two vertical bars) */
+.pause-icon {
+  width: 14px;
+  height: 20px;
+  position: relative;
+}
+
+.pause-icon::before,
+.pause-icon::after {
+  content: "";
+  position: absolute;
+  width: 4px;
+  height: 100%;
+  background: black;
+  border-radius: 1px;
+}
+
+.pause-icon::before {
+  left: 0;
+}
+
+.pause-icon::after {
+  right: 0;
+}
+
+.play-bar {
+  position: fixed;
+  bottom: 60px;
+  margin-right: 4px;
+  width: 72%;
+  height: 60px;
+  background-color: #263e2690;
+  border: 1px solid #282828;
+  border-radius: 7px;
+}
+
+.paus-btn {
+  filter: invert(1);
+}
+
+.playbar-buttons {
+  justify-content: center;
+  gap: 3px;
+}
+
+.songlist {
+  width: 100%;
+  height: 500px;
+  overflow-y: auto;
+
+}
+
+.songlist ul {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+
+
+
+.songlist ul li {
+  list-style-type: decimal;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid;
+  border-color: #3e3d3d;
+  border-radius: 5px;
+  padding: 12px 0px;
+  width: 95%;
+  background-color: #1e1e1e;
+}
+
+.song-img img {
+  width: 34px;
+  height: 34px;
+  filter: invert(1);
+}
+
+
+
+
+
+.playnow img {
+  width: 34px;
+  height: 34px;
+  filter: invert(1);
+
+}
+
+.songname {
+  width: 80px;
+  font-size: 14px;
+}
+
+.playnow {
+  font-size: 14px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  padding-right: 6px;
+}
+
+.songlist ul li:hover {
+  background-color: #282828;
+  box-shadow: 0 4px 12px rgba(30, 215, 96, 0.15);
+  transform: scale(1.02);
+  color: #fff;
+  cursor: pointer;
+}
+
+.playbar-buttons {
+  height: 100%;
+}
+
+.playbar-buttons img {
+  height: 28px;
+  width: 28px;
+  cursor: pointer;
+}
+
+.seek-bar {
+  width: 90%;
+  height: 6px;
+  border: 1px solid white;
+  border-radius: 7px;
+  position: relative;
+  bottom: 8px;
+  background-color: white;
+  cursor: pointer;
+
+}
+
+.seekbar-circle {
+  height: 12px;
+  width: 12px;
+  border-radius: 50%;
+  background-color: #4CAF50;
+  position: relative;
+  bottom: 3px;
+}
+
+.above-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.songinfo {
+  width: 160px;
+  padding: 0px 12px;
+}
+
+.timeinfo {
+  padding: 0 12px;
+  position: absolute;
+  right: 0px;
+  bottom: 2px;
+  font-size: 14px;
+}
+
+.seekbar-circle {
+  left: 0%;
+  transition: left 0.3s;
+}
+
+.above-end {
+  gap: 12px;
+}
+
+.range {
+  padding-right: 4px;
+}
+
+.media-btn {
+  width: 60px;
+  height: 60px;
+  background-color: #1DB954;
+  /* Spotify green */
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  padding: 0;
+  position: absolute;
+  bottom: 106px;
+  right: 22px;
+  opacity: 0;
+
+}
+
+
+.media-btn:hover {
+  transform: scale(1.1);
+}
+
+.media-btn .icon {
+  width: 28px;
+  height: 28px;
+  fill: black;
+}
+
+@keyframes pulsePause {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.15);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.playing .media-btn svg {
+  animation: pulsePause 1s infinite ease-in-out;
+  transform-origin: center;
+}
